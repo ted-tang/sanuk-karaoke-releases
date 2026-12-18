@@ -4,6 +4,20 @@ Installers and the automatic-update feed for Sanuk Karaoke, a karaoke app for th
 family. It plays songs on the TV from a computer, and everyone queues songs from
 their phone.
 
+<img src="https://raw.githubusercontent.com/ted-tang/sanuk-karaoke-releases/screenshots/tv/02-lyrics.jpg" alt="Sanuk Karaoke on the TV: the words light up as they're sung, over a photo">
+
+<p>
+<img src="https://raw.githubusercontent.com/ted-tang/sanuk-karaoke-releases/screenshots/phone/02-search.png" width="190" alt="Find a song on your phone">
+<img src="https://raw.githubusercontent.com/ted-tang/sanuk-karaoke-releases/screenshots/phone/07-up-next.png" width="190" alt="See who's singing next">
+<img src="https://raw.githubusercontent.com/ted-tang/sanuk-karaoke-releases/screenshots/phone/08-playing.png" width="190" alt="Follow along and send cheers to the TV">
+<img src="https://raw.githubusercontent.com/ted-tang/sanuk-karaoke-releases/screenshots/phone/10-your-turn.png" width="190" alt="Your phone tells you when it's your turn">
+</p>
+
+<img src="https://raw.githubusercontent.com/ted-tang/sanuk-karaoke-releases/screenshots/console/01-karaoke.png" alt="The console on the computer: what's playing, the QR code to join, and the queue">
+
+[More pictures](https://github.com/ted-tang/sanuk-karaoke-releases/tree/screenshots):
+every phone screen, the console, and the TV. They show the latest version.
+
 **[Download the latest version](https://github.com/ted-tang/sanuk-karaoke-releases/releases/latest)**,
 then pick the file for your computer from **Assets**. Each release lists what's new.
 
